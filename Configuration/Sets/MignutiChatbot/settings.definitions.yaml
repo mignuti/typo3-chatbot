@@ -1,0 +1,39 @@
+# Site settings are exposed to TypoScript as constants with the same name, so
+# the shared setup.typoscript reads them as {$plugin.tx_mignutichatbot.*}.
+categories:
+  MignutiChatbot:
+    label: 'Mignuti Chatbot'
+
+settings:
+  plugin.tx_mignutichatbot.projectId:
+    label: 'Project ID (prj_…)'
+    description: 'Public project key from the Mignuti admin → Embed. Nothing is rendered while it is empty.'
+    category: MignutiChatbot
+    type: string
+    default: ''
+  plugin.tx_mignutichatbot.secret:
+    label: 'Secret (sec_…)'
+    description: 'From the Mignuti admin → Embed. Domain-bound, safe to ship on the page.'
+    category: MignutiChatbot
+    type: string
+    default: ''
+  plugin.tx_mignutichatbot.consent:
+    label: 'Consent mode'
+    description: 'pending = wait until your cookie banner calls window.MignutiChatbot.setConsent("granted"); granted = load immediately.'
+    category: MignutiChatbot
+    type: string
+    default: 'pending'
+    enum:
+      pending: 'Wait for consent (GDPR-safe)'
+      granted: 'Load immediately'
+  plugin.tx_mignutichatbot.accent:
+    label: 'Accent color (hex, optional)'
+    description: 'Overrides the accent color set in the Mignuti admin, e.g. #6366f1.'
+    category: MignutiChatbot
+    type: string
+    default: ''
+  plugin.tx_mignutichatbot.hideForLoggedIn:
+    label: 'Hide for logged-in frontend users'
+    category: MignutiChatbot
+    type: bool
+    default: false

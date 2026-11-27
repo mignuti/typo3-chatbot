@@ -1,0 +1,14 @@
+# Append the Mignuti Chatbot widget loader to the end of the page <body>.
+# Only rendered when a Project ID is configured (constant substitution happens
+# before the condition is evaluated, so an empty key skips the tag entirely).
+[ '{$plugin.tx_mignutichatbot.projectId}' != '' ]
+page.footerData.1701 = TEXT
+page.footerData.1701.value (
+<script src="https://widget.mignuti.com/v1.js" data-project="{$plugin.tx_mignutichatbot.projectId}" data-secret="{$plugin.tx_mignutichatbot.secret}" data-consent="{$plugin.tx_mignutichatbot.consent}" data-accent="{$plugin.tx_mignutichatbot.accent}" async></script>
+)
+[END]
+
+# Optionally hide the widget for logged-in frontend users.
+[ '{$plugin.tx_mignutichatbot.hideForLoggedIn}' in ['1', 'true'] and frontend.user.isLoggedIn ]
+page.footerData.1701 >
+[END]

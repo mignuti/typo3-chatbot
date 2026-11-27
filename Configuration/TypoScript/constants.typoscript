@@ -1,0 +1,16 @@
+plugin.tx_mignutichatbot {
+    # cat=Mignuti Chatbot/enable/010; type=string; label=Project ID (prj_…): Public project key from the Mignuti admin → Embed
+    projectId =
+
+    # cat=Mignuti Chatbot/enable/020; type=string; label=Secret (sec_…): From the Mignuti admin → Embed. Domain-bound, safe to ship on the page
+    secret =
+
+    # cat=Mignuti Chatbot/enable/030; type=options[Wait for consent (GDPR-safe)=pending,Load immediately=granted]; label=Consent mode
+    consent = pending
+
+    # cat=Mignuti Chatbot/enable/040; type=string; label=Accent color (hex, optional): Overrides the accent color set in the Mignuti admin, e.g. #6366f1
+    accent =
+
+    # cat=Mignuti Chatbot/enable/050; type=boolean; label=Hide for logged-in frontend users: Do not show the chatbot to logged-in website users
+    hideForLoggedIn = 0
+}

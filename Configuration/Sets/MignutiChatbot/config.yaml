@@ -1,0 +1,5 @@
+# Site Set (TYPO3 13.1+): Site Management → Sites → Edit → Sets → "Mignuti Chatbot".
+# Its settings show up under Site Management → Settings. TYPO3 11/12 ignore this
+# folder and use the static template from Configuration/TypoScript instead.
+name: mignuti/chatbot
+label: 'Mignuti Chatbot'
