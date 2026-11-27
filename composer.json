@@ -2,7 +2,14 @@
   "name": "mignuti/typo3-chatbot",
   "type": "typo3-cms-extension",
   "description": "AI chatbot for TYPO3, trained on your own content. Adds the Mignuti Chatbot widget to every page via a site set or static TypoScript template.",
-  "keywords": ["TYPO3", "extension", "chatbot", "AI", "GDPR", "site set"],
+  "keywords": [
+    "TYPO3",
+    "extension",
+    "chatbot",
+    "AI",
+    "GDPR",
+    "site set"
+  ],
   "homepage": "https://chatbot.mignuti.com/en/typo3",
   "license": "GPL-2.0-or-later",
   "authors": [
